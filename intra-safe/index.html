@@ -1,119 +1,208 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0a1030">
-<title>أهلاً بكم | Welcome</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#080d26; --navy:#0f1842; --navy2:#1a2660; --ivory:#f4efe4;
-  --gold:#d6b27a; --gold2:#f0dcb4; --green:#00af56; --mute:#a7b0d3; --line:rgba(214,178,122,.22);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{
-  min-height:100vh;color:var(--ivory);
-  font-family:"IBM Plex Sans Arabic","Segoe UI",system-ui,sans-serif;font-synthesis:none;
-  background:
-    radial-gradient(120% 60% at 50% 0%,#24347f 0%,transparent 60%),
-    radial-gradient(80% 50% at 100% 100%,rgba(0,175,86,.16) 0%,transparent 60%),
-    var(--ink);
-  display:flex;justify-content:center;padding:26px 20px 34px;overflow-x:hidden;position:relative;
-}
-/* faint hex field */
-body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64l28 16v17M28 64L0 80v17' fill='none' stroke='%23d6b27a' stroke-width='1'/%3E%3C/svg%3E");
-  -webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
-.wrap{width:100%;max-width:440px;position:relative;z-index:1}
-:lang(ar){letter-spacing:0;line-height:1.85}
-:lang(en){letter-spacing:.01em;line-height:1.6}
-
-.top{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gold);
-  letter-spacing:.14em;text-transform:uppercase}
-html[lang=ar] .top{letter-spacing:0;font-size:13px}
-.top i{flex:1;height:1px;margin:0 12px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
-
-/* lockup */
-.lock{margin:30px 0 34px;display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:0}
-.plate{border-radius:20px;display:flex;align-items:center;justify-content:center;padding:18px 14px;min-height:112px}
-.plate.intra{background:linear-gradient(160deg,#fbf8f1,#e9e2d1);box-shadow:0 18px 40px -18px #000,inset 0 0 0 1px rgba(255,255,255,.6)}
-.plate.intra img{width:100%;max-width:150px;height:auto;display:block}
-.plate.safe{background:linear-gradient(160deg,#141d4d,#0b1236);box-shadow:0 18px 40px -18px #000,inset 0 0 0 1px var(--line);position:relative;overflow:hidden}
-.plate.safe::after{content:"";position:absolute;inset:-30%;background:radial-gradient(circle,rgba(214,178,122,.28),transparent 55%);animation:glow 5s ease-in-out infinite}
-.plate.safe img{width:96px;height:auto;display:block;position:relative;z-index:1;filter:drop-shadow(0 4px 14px rgba(214,178,122,.35))}
-.join{width:44px;display:flex;align-items:center;justify-content:center;position:relative}
-.join::before{content:"";position:absolute;inset-inline:0;top:50%;height:1px;background:linear-gradient(90deg,var(--green),var(--gold))}
-.join span{position:relative;width:30px;height:30px;border-radius:50%;background:var(--ink);border:1px solid var(--gold);
-  display:grid;place-items:center;color:var(--gold2);font-size:17px;line-height:1;font-family:"Reem Kufi",sans-serif}
-
-h1{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;font-weight:700;font-size:clamp(46px,15vw,64px);
-  line-height:1.15;text-align:center;
-  background:linear-gradient(180deg,#fff7e4 10%,var(--gold) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-html[lang=en] h1{font-size:clamp(40px,12.5vw,54px);line-height:1.1;letter-spacing:-.005em}
-.sub{margin:14px auto 0;max-width:34ch;text-wrap:balance;text-align:center;color:var(--mute);font-size:16px;font-weight:300}
-.sub b{color:var(--ivory);font-weight:500}
-
-.seam{margin:30px auto 24px;width:120px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--green) 50%,var(--gold) 50%)}
-
-.card{position:relative;padding:18px 22px;border-radius:16px;margin-bottom:12px;
-  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);}
-.card::before{content:"";position:absolute;inset-block:16px;inset-inline-start:0;width:3px;border-radius:3px;
-  background:linear-gradient(var(--green),var(--gold))}
-.card h2{font-size:13px;font-weight:500;color:var(--gold);margin-bottom:4px}
-html[lang=en] .card h2{letter-spacing:.14em;text-transform:uppercase;font-size:11.5px}
-.card p{font-size:16px;font-weight:300;color:#e9e6dd}
-
-.foot{display:flex;justify-content:space-between;align-items:center;margin-top:26px;font-size:13px;color:var(--mute)}
-button{background:none;border:1px solid var(--line);color:var(--gold2);border-radius:999px;padding:7px 18px;
-  font:inherit;font-size:13px;cursor:pointer}
-button:active{background:rgba(214,178,122,.12)}
-
-[data-en]{display:none}
-html[lang=en] [data-ar]{display:none}
-html[lang=en] [data-en]{display:revert}
-
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
-.top,.lock,h1,.sub,.seam,.card,.foot{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
-.lock{animation-delay:.1s} h1{animation-delay:.25s} .sub{animation-delay:.35s} .seam{animation-delay:.45s}
-.card:nth-of-type(1){animation-delay:.55s} .card:nth-of-type(2){animation-delay:.68s} .foot{animation-delay:.8s}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0c142c">
+  <meta name="description" content="صفحة الترحيب الرسمية بوفد الشركة الوطنية للخدمات الأمنية (سيف) في إنترا للتقنيات الدفاعية — Official welcome page for the National Security Services Company (SAFE) delegation at INTRA Defense Technologies.">
+  <title>أهلاً بوفد سيف | إنترا للتقنيات الدفاعية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-  <div class="top"><span><span data-ar>زيارة رسمية</span><span data-en>Official visit</span></span><i></i><span><span data-ar>الرياض</span><span data-en>Riyadh</span></span></div>
+  <div class="page">
+    <header class="topbar">
+      <div class="protocol-meta">
+        <span>
+          <span data-ar>زيارة رسمية</span>
+          <span data-en>Official Visit</span>
+        </span>
+        <span class="protocol-dot" aria-hidden="true"></span>
+        <span>
+          <span data-ar>الرياض</span>
+          <span data-en>Riyadh</span>
+        </span>
+      </div>
 
-  <div class="lock">
-    <div class="plate intra"><img alt="Intra Defense Technologies" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE5OCA3Ny41IDQwNi4xIDk0Ij4KPCEtLSBTVkcgY3JlYXRlZCB3aXRoIEFycm93LCBieSBRdWl2ZXJBSSAoaHR0cHM6Ly9xdWl2ZXIuYWkpIC0tPgogIDxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+LmNscy0wIHtmaWxsOiMyQTM5NzI7fQouY2xzLTEge2ZpbGw6dXJsKCNTVkdJRF8xXyk7fQouY2xzLTIge2ZpbGw6dXJsKCNTVkdJRF8yXyk7fQouY2xzLTMge2ZpbGw6dXJsKCNTVkdJRF8zXyk7fQouY2xzLTQge2ZpbGw6dXJsKCNTVkdJRF80Xyk7fTwvc3R5bGU+CiAgPHBhdGggY2xhc3M9ImNscy0wIiBkPSJtMjA2IDExMHYyOGMwIDMuNS01LjIgMy41LTUuMiAwdi0yOGMtMC4xLTMuNCA1LjItMy41IDUuMiAweiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTIzOCAxMjAuMXYxOC45YzAgMy40LTUuMyAzLjYtNS4zLTAuMXYtMjEuM2MwLTIuNi0yLjMtNC44LTUuMi00LjhoLTkuMWMtMi44IDAuMS01LjQgMi4yLTUuNCA1LjF2MjEuNWMwIDMuMi01LjMgMi44LTUuMyAwdi0yMi4xYzAuMi01IDQuMy05LjYgOS45LTkuNmg4LjdjNyAwIDExLjUgNC40IDExLjcgMTB2Mi40eiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTI0Mi44IDEwNy43aDI1LjJjMy40IDAgMy43IDUuMyAwIDUuM2gtMTB2MjYuMWMtMC4yIDMuNS01LjQgMy41LTUuNCAwbC0wLjEtMjYuMWgtMTAuNGMtMy0wLjItMy4yLTUuMyAwLjctNS4zeiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTI5OS45IDEyNC45YzMuNiAxLjggNS4yIDQuOCA1LjEgMTAuMXY0YzAuMSAzLjUtNS4xIDMuNi01LjEgMHMwLjgtMTAuOS00LjYtMTFoLTE3LjN2MTFjMCAzLjctNSAzLjUtNS4xIDAuNHYtMzAuNGMwLTEuNCAxLjUtMS4zIDIuMS0xLjNoMTkuMWMxMC4yIDAgMTMuMyAxMi4zIDUuOCAxNy4yem0tMjEuOS0yLjJoMTMuOGM3LjcgMC4yIDcuOS05LjctMC4yLTkuOGgtMTMuNnY5Ljh6Ii8+CiAgPHBhdGggY2xhc3M9ImNscy0wIiBkPSJtMzQyLjYgMTE4djIxYzAgMy4zLTUuMSAzLjQtNS4xIDB2LTUuM2gtMjMuOXY1LjNjMCAzLjMtNS4yIDMuNi01LjIgMHYtMjFjMC01LjggNC4zLTEwLjMgMTAtMTAuM2gxMy45YzUuOCAwIDEwLjMgNC41IDEwLjMgMTAuM3ptLTUuMiAxMHYtMTAuMmMtMC40LTQuNy01LjQtNS04LjUtNC45bC05LjYgMC4xYy0zLjEgMC4yLTUuOCAxLjYtNS43IDQuOHYxMC4yaDIzLjh6Ii8+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF8xXyIgeDE9IjM4OS42IiB4Mj0iNDA0LjQiIHkxPSItMTIwLjIiIHkyPSItNzcuOTgiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAyMDcpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjQUFCMEMyIiBvZmZzZXQ9IjAiLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiM3Rjg2QTUiIG9mZnNldD0iLjA5MzI5Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNUI2MzhEIiBvZmZzZXQ9Ii4xOTE0Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNDA0QTdBIiBvZmZzZXQ9Ii4yODU0Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMkUzOTZEIiBvZmZzZXQ9Ii4zNzM3Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMjUzMDY3IiBvZmZzZXQ9Ii40NTQ1Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMjIyRDY1IiBvZmZzZXQ9Ii41MjA5Ii8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Im0zOTMgODIuN2MtNC4xIDIuOC03LjMgOS4zLTcgMTUuMyAwLjQgOC4xIDEuOSAxMS42IDQuNSAxNS43IDMuNyA2IDQuNSAxMC42IDMuNSAxMy4yLTEuNiA0LjUtNyA3LjEtMTAuNSA2LjgtOC43LTAuNS0xMS44LTEwLjMtMTEuOS0xNi44IDAtOC4zIDQuOC0xNy45IDcuNC0yMS40IDQuNS02LjIgOS44LTkuOSAxNC0xMi40di0wLjR6Ii8+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF8yXyIgeDE9IjM5MSIgeDI9IjQwNSIgeTE9Ii0xMjAuNyIgeTI9Ii0xMjAuNyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIwNykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiMyMjJENjUiIG9mZnNldD0iMCIvPgogICAgPHN0b3Agc3RvcC1jb2xvcj0iIzdFODVBNCIgb2Zmc2V0PSIxIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Im0zOTMgODIuOWMzLjEtMiA5LjEtNCAxMS45LTAuOCA0IDQgMSAxMC40LTMuOSAxMi41bC02LjYgMi44Yy01LjEgMi01LjggOC43LTQuNyAxMi4yaC0wLjNjLTEuNC0zLjQtNC4xLTEyLjMtMC40LTE5LjYgMS0yIDIuMy01LjUgNC44LTdsLTAuOC0wLjF6Ii8+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF8zXyIgeDE9IjQwOSIgeDI9IjQ0My4xIiB5MT0iLTExMS44IiB5Mj0iLTk0LjIiIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAyMDcpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMDA4RDNGIiBvZmZzZXQ9IjAiLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEFGNTYiIG9mZnNldD0iLjUzMzciLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiM4MENBOUMiIG9mZnNldD0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHBhdGggY2xhc3M9ImNscy0zIiBkPSJtNDQzLjEgMTE3LjVjLTEuNi0zLjQtNi4yLTEwLjEtMTAuMS0xMy40LTUuNi01LjQtMTQuNy04LjQtMjAuNy04LjQtMTEuNy0wLjEtMTcuOCA1LjYtMTguNCAxMC44LTAuNSA0LjQgMi4xIDguNiA1LjIgMTAuNSAzLjYgMi4yIDguMyAxLjEgMTQuMi0yIDcuNi00IDE1LjItMS40IDE2LjcgNC40bDIuMiA2LjNjMi44IDcuNSAxMC4yIDguNyAxMy4yIDQuMiAyLjItMy4xIDAuNy05LTIuMy0xMi40eiIvPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSURfNF8iIHgxPSIzOTguMSIgeDI9IjM2MCIgeTE9Ii03OS42IiB5Mj0iLTY4LjciIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAyMDcpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMDA5NjQ1IiBvZmZzZXQ9Ii40NDg1Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMEJBOTVFIiBvZmZzZXQ9Ii41NjQ0Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjNUVCODg2IiBvZmZzZXQ9Ii43NDQ5Ii8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjODBDQTlDIiBvZmZzZXQ9IjEiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxwYXRoIGNsYXNzPSJjbHMtNCIgZD0ibTM3NyAxMzEuMWMtMy0zLjUtMy4zLTE0LjEtMTEuOS0xNC4xLTIuMiAwLTUuNSAyLTYgNS0wLjcgNi40IDMuOSAxMi4xIDYuOSAxNi41IDUuMSA3IDEwLjQgMTAgMTcuMSAxMi41IDE3LjUgNi42IDI5LjktMi41IDI1LjQtMTMuNi00LjQtOC4zLTExLjQtNy45LTE5LjktMi44LTUuMiAxLjktMTAtMS4yLTExLjYtMy41eiIvPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSURfNV8iIHgxPSIzNTkuMSIgeDI9IjM4Ny4yIiB5MT0iLTExOC44IiB5Mj0iLTExOC44IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgMjAuMjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjODBDQTlDIiBvZmZzZXQ9IjAiLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMDk2NDUiIG9mZnNldD0iLjQzNTIiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxwYXRoIGQ9Im0zNTkuMSAxMzAuMWM2LjUgNy44IDE3LjggMTAuMyAyOC4xIDUuMy00LjUgMC4yLTkuMy0wLjgtMTEuMi01LjUtMi42LTctNC42LTEzLjMtMTEuNS0xMi45LTEuNiAwLTQuNSAxLjYtNS40IDQtMC43IDIuNi0wLjUgNS42IDAuNCA4LjFsLTAuNCAxeiIgZmlsbD0idXJsKCNTVkdJRF81XykiLz4KICA8bGluZWFyR3JhZGllbnQgaWQ9IlNWR0lEXzZfIiB4MT0iNDE3LjgiIHgyPSI0NDYiIHkxPSItOTUuOCIgeTI9Ii05NS44IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgMjAuMjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMDA4RDNGIiBvZmZzZXQ9IjAiLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiMwMEFGNTYiIG9mZnNldD0iLjUzMzciLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiM4MENBOUMiIG9mZnNldD0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHBhdGggZD0ibTQ0My4xIDExNy41Yy02LjYtNi0xNS43LTkuNS0yNS4zLTQuNiA1LjUgMC4xIDEwLjIgMiAxMS43IDcuMSAyLjYgNy41IDQgMTEuOSA5LjUgMTIuNSAyLjkgMC40IDUuOS0xLjUgNi42LTQuNSAwLjctNC42LTEuMS04LjQtMi4yLTEwLjVoLTAuM3oiIGZpbGw9InVybCgjU1ZHSURfNl8pIi8+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF83XyIgeDE9IjQwNyIgeDI9IjQyOS40IiB5MT0iLTk1IiB5Mj0iLTEzMi45IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgMjAuMjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMjIyRDY1IiBvZmZzZXQ9IjAiLz4KICAgIDxzdG9wIHN0b3AtY29sb3I9IiM3RTg1QTQiIG9mZnNldD0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHBhdGggZD0ibTQwNyAxNjUuNmM0LjUtMyA3LjktOSA3LjYtMTUtMC4xLTYuNi0xLjctMTEtNC43LTE1LjctMy4zLTUuOC0zLjktMTAuOC0xLjQtMTQgMy4xLTQuMyA4LTUuOCAxMi00LjQgNS4xIDEuNiAxMC4xIDguMSA4LjUgMjAuNC0wLjkgNS4yLTMuNSAxMy03IDE3LjItMy44IDQuNi05LjMgOC41LTE0LjQgMTEuNWgtMC42eiIgZmlsbD0idXJsKCNTVkdJRF83XykiLz4KICA8bGluZWFyR3JhZGllbnQgaWQ9IlNWR0lEXzhfIiB4MT0iMzk0LjYiIHgyPSI0MTQuNiIgeTE9Ii0xMzIuMiIgeTI9Ii0xMzIuMiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDIwLjI1KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgPHN0b3Agc3RvcC1jb2xvcj0iIzdFODVBNCIgb2Zmc2V0PSIwIi8+CiAgICA8c3RvcCBzdG9wLWNvbG9yPSIjMjIyRDY1IiBvZmZzZXQ9IjEiLz4KICA8L2xpbmVhckdyYWRpZW50PgogIDxwYXRoIGQ9Im00MDcgMTY1LjZjLTMuMSAxLjgtOC4xIDIuOC0xMC40IDEuMy01LjUtMy40LTMuMS0xMCAyLTEyLjVsNi45LTIuNGMzLjUtMS41IDYuMS02LjkgNS4xLTEyLjRoMC40YzIgMy40IDQgNy41IDMuNSAxNC0wLjUgMy44LTIuNSA5LjQtNy4xIDEyaC0wLjR6IiBmaWxsPSJ1cmwoI1NWR0lEXzhfKSIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTQ2NS42IDEwNy41Yy0xLjMgMC0yLjYgMS0yLjYgMi41djI5YzAgMy41IDUuMSAzLjUgNS4xIDAuMWwtMC4xLTI5LjFjMC0xLjYtMS4xLTIuNS0yLjQtMi41eiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTU5Mi41IDExMy4xYzEuNSAwIDIuNS0xLjEgMi41LTIuNiAwLTEuNC0xLjEtMi42LTIuNS0yLjZzLTIuNiAxLjItMi42IDIuNiAxLjEgMi42IDIuNiAyLjZ6Ii8+CiAgPHBhdGggY2xhc3M9ImNscy0wIiBkPSJtNTc2LjUgMTEzLjFjMS41IDAgMi41LTEuMSAyLjUtMi42IDAtMS40LTEuMS0yLjYtMi41LTIuNnMtMi42IDEuMi0yLjYgMi42IDEuMSAyLjYgMi42IDIuNnoiLz4KICA8cGF0aCBjbGFzcz0iY2xzLTAiIGQ9Im01OTAuMSAxMTAuNWMwLTEuNC0xLjItMi42LTIuNi0yLjZzLTIuNSAxLjItMi41IDIuNiAxLjEgMi42IDIuNiAyLjYgMi41LTEuMSAyLjUtMi42eiIvPgogIDxwYXRoIGNsYXNzPSJjbHMtMCIgZD0ibTYwMCAxMDcuNmMtMS4zIDAtMi40IDAuOS0yLjQgMi40djI4LjljMCAzLjYgNC45IDMuNiA0LjkgMHYtMjguOGMwLjEtMS43LTEuMS0yLjUtMi41LTIuNXoiLz4KICA8cGF0aCBjbGFzcz0iY2xzLTAiIGQ9Im01OTIuNSAxMTQuN2MtMS4zIDAtMi40IDEuMi0yLjQgMi44djEwLjVjLTAuMSAyLTAuNyAyLTIuMSAyaC01LjVjLTAuOCAwLTEuNS0wLjQtMS42LTEuOXYtMTAuNmMwLTIuNi00LjUtNC40LTQuOSAwLjV2MTAuNGMwLjEgMS0wLjQgMS43LTEuNiAxLjdoLTkxLjN2LTEyLjZjMC0zLjUtNS4xLTMuOS01LjEgMHYxMmMtMC4xIDUuMS0xLjQgNS42LTUgNS42aC0yYy0zLjQgMC00IDUuNCAwIDUuNGgzLjZjNS4zIDAgNy0xLjUgOC02aDkyLjFjMS45IDAuMSAzLjIgMCA0LjMtMS45IDAuNyAxLjUgMS42IDEuOSA0IDEuOWw0LjktMC4xYzIuNiAwLjEgNSAwLjUgNi4yLTIuNCAwLjUtMS40IDAuOC0zIDAuOC0zLjl2LTEwLjZjMC0xLjUtMS0yLjgtMi40LTIuOHoiLz4KPC9zdmc+"></div>
-    <div class="join"><span>×</span></div>
-    <div class="plate safe"><img alt="Safe Security" src="https://www.safesecurity.sa/Style%20Library/ar-sa/RevampAssets/images/shared/logo.svg" onerror="this.onerror=null;this.src='data:image/png;base64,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'"></div>
+      <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language to English">
+        <span data-ar>English</span>
+        <span data-en>العربية</span>
+      </button>
+    </header>
+
+    <main class="main">
+      <section class="hero" aria-labelledby="welcome-heading">
+        <div class="hero-rule" aria-hidden="true"></div>
+        <h1 id="welcome-heading">
+          <span data-ar>أهلاً بكم في إنترا للتقنيات الدفاعية</span>
+          <span data-en>Welcome to INTRA Defense Technologies</span>
+        </h1>
+        <p class="hero-lead">
+          <span data-ar>يسرّنا الترحيب بوفد الشركة الوطنية للخدمات الأمنية (سيف) في مقرنا بمدينة الرياض.</span>
+          <span data-en>We are pleased to welcome the delegation from the National Security Services Company (SAFE) to our headquarters in Riyadh.</span>
+        </p>
+      </section>
+
+      <section class="orgs" aria-label="الجهات المشاركة — Participating Organizations">
+        <a id="link-intra" class="org-card org-intra" href="https://intra.sa/" target="_blank" rel="noopener noreferrer">
+          <div class="org-header">
+            <span class="org-role">
+              <span data-ar>الجهة المستضيفة</span>
+              <span data-en>Host Organization</span>
+            </span>
+            <span class="org-domain" aria-hidden="true">intra.sa ↗</span>
+          </div>
+          <div class="logo-stage logo-stage--light">
+            <img
+              id="intra-logo"
+              class="logo-intra"
+              src="intra-logo.svg"
+              alt="شعار شركة إنترا للتقنيات الدفاعية — INTRA Defense Technologies"
+              width="196"
+              height="45"
+            >
+          </div>
+          <h2 class="org-name">
+            <span data-ar>إنترا للتقنيات الدفاعية</span>
+            <span data-en>INTRA Defense Technologies</span>
+          </h2>
+          <p class="org-desc">
+            <span data-ar>شركة سعودية رائدة في تطوير وتصميم وتصنيع الأنظمة المسيرة والتقنيات المتقدمة.</span>
+            <span data-en>A Saudi company leading in the design, development, and manufacturing of autonomous systems and advanced technologies.</span>
+          </p>
+        </a>
+
+        <div class="org-connector" aria-hidden="true">
+          <span class="connector-line"></span>
+          <span class="connector-mark">×</span>
+          <span class="connector-line"></span>
+        </div>
+
+        <a id="link-safe" class="org-card org-safe" href="https://www.safesecurity.sa/ar/pages/default.aspx" target="_blank" rel="noopener noreferrer">
+          <div class="org-header">
+            <span class="org-role">
+              <span data-ar>الوفد الضيف</span>
+              <span data-en>Visiting Delegation</span>
+            </span>
+            <span class="org-domain" aria-hidden="true">safesecurity.sa ↗</span>
+          </div>
+          <div class="logo-stage logo-stage--dark">
+            <img
+              id="safe-logo"
+              class="logo-safe"
+              src="logo.svg"
+              alt="شعار الشركة الوطنية للخدمات الأمنية (سيف) — National Security Services Company (SAFE)"
+              width="88"
+              height="52"
+            >
+          </div>
+          <h2 class="org-name">
+            <span data-ar>الشركة الوطنية للخدمات الأمنية (سيف)</span>
+            <span data-en>National Security Services Company (SAFE)</span>
+          </h2>
+          <p class="org-desc">
+            <span data-ar>إحدى شركات صندوق الاستثمارات العامة، متخصصة في تقديم الحلول والخدمات الأمنية المتكاملة.</span>
+            <span data-en>A Public Investment Fund (PIF) company specializing in integrated security solutions and services.</span>
+          </p>
+        </a>
+      </section>
+
+      <section class="context-grid" aria-label="سياق الزيارة — Visit Context">
+        <article class="context-card">
+          <h2>
+            <span data-ar>عن الزيارة</span>
+            <span data-en>About the Visit</span>
+          </h2>
+          <p>
+            <span data-ar>لقاء رسمي يجمع الشركتين لتبادل الخبرات، واستعراض القدرات الوطنية، وبحث أوجه التعاون المشترك.</span>
+            <span data-en>An official meeting bringing both organizations together to exchange expertise, review national capabilities, and explore areas of mutual cooperation.</span>
+          </p>
+        </article>
+
+        <article class="context-card">
+          <h2>
+            <span data-ar>شكراً لزيارتكم</span>
+            <span data-en>Thank You for Visiting</span>
+          </h2>
+          <p>
+            <span data-ar>نقدّر وقتكم وهذه الزيارة الكريمة، ونتطلع إلى حوار مثمر يخدم التطلعات المشتركة بين الشركتين.</span>
+            <span data-en>We appreciate your time and visit, and look forward to productive discussions that serve the shared objectives of both organizations.</span>
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>
+        <span data-ar>إنترا للتقنيات الدفاعية — الرياض، المملكة العربية السعودية</span>
+        <span data-en>INTRA Defense Technologies — Riyadh, Kingdom of Saudi Arabia</span>
+      </span>
+      <nav class="footer-links" aria-label="المواقع الرسمية — Official Websites">
+        <a href="https://intra.sa/" target="_blank" rel="noopener noreferrer">intra.sa</a>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <a href="https://www.safesecurity.sa/ar/pages/default.aspx" target="_blank" rel="noopener noreferrer">safesecurity.sa</a>
+      </nav>
+    </footer>
   </div>
 
-  <h1><span data-ar>أهلاً بكم</span><span data-en>Welcome</span></h1>
-  <p class="sub"><span data-ar>يسرّنا استقبال فريق <b>شركة سيف</b> في <b>إنترا الدفاعية</b></span><span data-en>We are glad to host the <b>Safe Security</b> team at <b>Intra Defense</b></span></p>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("lang-toggle");
+      var titles = {
+        ar: "أهلاً بوفد سيف | إنترا للتقنيات الدفاعية",
+        en: "Welcome SAFE Delegation | INTRA Defense Technologies"
+      };
 
-  <div class="seam"></div>
+      function setLang(lang) {
+        var isEn = lang === "en";
+        root.lang = isEn ? "en" : "ar";
+        root.dir = isEn ? "ltr" : "rtl";
+        document.title = isEn ? titles.en : titles.ar;
+        btn.setAttribute("aria-label", isEn ? "التبديل إلى اللغة العربية" : "Switch language to English");
+      }
 
-  <div class="card">
-    <h2><span data-ar>عن الزيارة</span><span data-en>The visit</span></h2>
-    <p><span data-ar>لقاء يجمع الشركتين لتبادل الخبرات وبحث فرص التعاون.</span><span data-en>A meeting between the two companies to exchange experience and explore ways to work together.</span></p>
-  </div>
-  <div class="card">
-    <h2><span data-ar>شكراً لزيارتكم</span><span data-en>Thank you</span></h2>
-    <p><span data-ar>نقدّر وقتكم، ونتطلع لشراكة مثمرة بين الشركتين.</span><span data-en>We appreciate your time and look forward to a productive partnership.</span></p>
-  </div>
+      btn.addEventListener("click", function () {
+        setLang(root.lang === "ar" ? "en" : "ar");
+      });
 
-  <div class="foot"><span><span data-ar>٨ ديسمبر ٢٠٢٦م</span><span data-en>8 December 2026</span></span><button id="t">English</button></div>
-</div>
-<script>
-var h=document.documentElement,b=document.getElementById('t');
-b.onclick=function(){var en=h.lang!=='en';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';b.textContent=en?'العربية':'English'};
-</script>
+      /*
+       * Reliable loader for the supplied logo.svg file:
+       * The provided logo.svg contains PNG image bytes (78x46 RGBA).
+       * Some web servers send Content-Type: image/svg+xml for .svg files,
+       * which causes strict browsers to reject PNG bytes in <img>.
+       * If that happens, fetch the exact same logo.svg bytes and render
+       * them as an unmodified image/png Blob URL.
+       */
+      var safeLogo = document.getElementById("safe-logo");
+      if (safeLogo) {
+        function handleSafeLogoError() {
+          safeLogo.removeEventListener("error", handleSafeLogoError);
+          fetch("logo.svg")
+            .then(function (res) {
+              if (!res.ok) throw new Error("Failed to load logo.svg");
+              return res.arrayBuffer();
+            })
+            .then(function (buf) {
+              var bytes = new Uint8Array(buf);
+              var isPng = bytes.length > 4 && bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47;
+              var mime = isPng ? "image/png" : "image/svg+xml";
+              safeLogo.src = URL.createObjectURL(new Blob([buf], { type: mime }));
+            })
+            .catch(function () {
+              /* Leave alt text visible if file is genuinely unreachable */
+            });
+        }
+
+        safeLogo.addEventListener("error", handleSafeLogoError);
+        if (safeLogo.complete && safeLogo.naturalWidth === 0) {
+          handleSafeLogoError();
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
